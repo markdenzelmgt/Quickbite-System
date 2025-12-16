@@ -1,0 +1,97 @@
+/* Scope all auth styles */
+.auth-page * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Kumbh Sans', sans-serif;
+}
+
+/* Hero */
+.auth-page .auth__hero {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+    background: #141414;
+    padding: 50px 20px;
+}
+
+/* Form Container */
+.auth-page .auth__form--container {
+    background: linear-gradient(145deg, #b71c1c, #ff4d4d);
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(255, 77, 77, 0.4);
+    width: 100%;
+    max-width: 400px;
+    color: #fff;
+}
+
+/* Input Group (Icon + Input) */
+.auth-page .input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+.auth-page .input-group i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #ffd6d6;
+    font-size: 16px;
+}
+.auth-page .input-group input {
+    width: 100%;
+    padding: 14px 18px 14px 40px;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    transition: all 0.3s;
+}
+.auth-page .input-group input::placeholder {
+    color: #ffd6d6;
+}
+.auth-page .input-group input:focus {
+    background: rgba(255,255,255,0.3);
+}
+
+/* Form Button */
+.auth-page .auth__form--container button {
+    width: 100%;
+    padding: 14px;
+    background: #fff;
+    color: #b71c1c;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.auth-page .auth__form--container button:hover {
+    background: #ffd6d6;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .auth-page .auth__hero {
+        flex-direction: column;
+        padding: 20px;
+    }
+    .auth-page .auth__form--container {
+        margin-right: 0;
+        margin-bottom: 30px;
+    }
+    .auth-page .row {
+        flex-direction: column;
+    }
+}
+
+/* Remove underline from QuickBite logo */
+#navbar__logo {
+    text-decoration: none;
+}
+

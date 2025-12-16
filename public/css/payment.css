@@ -1,0 +1,57 @@
+body {
+    background: #141414;
+    font-family: 'Kumbh Sans', sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.payment__container {
+    background: linear-gradient(135deg, #b71c1c, #ff4d4d);
+    padding: 40px;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.payment__container h1 {
+    margin-bottom: 10px;
+}
+
+.payment__container p {
+    margin-bottom: 20px;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #141414;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: black;
+}
+
+.hidden {
+    display: none;
+}
